@@ -2,6 +2,8 @@
 
 An internal register for reviewing policies, procedures and spreadsheets. A document can pass through several departments, with one or more reviewers at each stage.
 
+[Live Demo](https://khant0re.github.io/document-workflow/)
+
 ![Reviewing a revised equipment handover procedure](docs/review.png)
 
 ## Try a review
