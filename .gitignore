@@ -1,0 +1,11 @@
+.env
+.env.*
+data/
+target/
+*.jar
+web/node_modules/
+web/demo/
+web/dist/
+.idea/
+.DS_Store
+*.log

@@ -1,0 +1,28 @@
+[
+  {
+    "id":"OPS-024","title":"Equipment handover procedure","department":"Operations","owner":"dana","days":2,
+    "route":[["arman"],["mira","timur"],["aliya"]],
+    "text":"01   Purpose\n\nEvery laptop, monitor and access card issued to an employee must have a named custodian. This procedure applies to both offices and to equipment delivered to remote staff.\n\n02   Before handover\n\nThe service desk records the asset tag, serial number and condition of each item. The receiving employee checks the list and reports any discrepancy before signing.\n\n03   Transfers and returns\n\nThe team lead must notify the service desk within one business day of a transfer. Both custodians sign the handover record. Returned devices remain in locked storage until inspection.\n\n04   Record keeping\n\nOperations keeps the signed form with the asset register entry for three years after the equipment is returned.",
+    "before":"one business day","previous":"five business days"
+  },
+  {
+    "id":"FIN-018","title":"Travel expense guidelines","department":"Finance","owner":"aliya","days":-1,"route":[["mira"],["arman"]],
+    "text":"01   Travel requests\n\nSubmit the destination, project code and estimated costs to the budget owner before booking.\n\n02   Supporting documents\n\nAttach itemised receipts and boarding passes. Submit the claim within five working days of returning."
+  },
+  {
+    "id":"IT-042","title":"Quarterly access review","department":"IT services","owner":"timur","days":5,"route":[["mira","arman"]],
+    "text":"01   Scope\n\nReview all active contractor and employee accounts by the last Friday of the quarter.\n\n02   Follow-up\n\nManagers record the business reason for each retained entitlement. Unconfirmed access is referred to the service desk."
+  },
+  {
+    "id":"HR-011","title":"New starter checklist","department":"People","owner":"mira","days":3,"route":[["dana"],["aliya"]],
+    "text":"01   Before the first day\n\nConfirm the start date, team assignment and equipment requirements.\n\n02   On arrival\n\nArrange a short orientation, an introduction to the team and an equipment handover."
+  },
+  {
+    "id":"OPS-019","title":"Office key register","department":"Operations","owner":"mira","days":4,"route":[["arman"]],
+    "text":"01   Responsibility\n\nThe duty manager signs keys in and out at reception.\n\n02   Lost keys\n\nReport missing keys to the facilities coordinator within one hour."
+  },
+  {
+    "id":"IT-031","title":"Backup verification policy","department":"IT services","owner":"dana","days":-2,"route":[["mira"]],
+    "text":"01   Monthly check\n\nRestore a randomly selected archive in an isolated environment. Compare the file inventory with the original manifest and record the outcome."
+  }
+]
